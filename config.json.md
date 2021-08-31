@@ -1,12 +1,12 @@
 `config.json` is a JSON file where the bot's configuration is stored.
 
-## `bot` Object
+## `bot`
 
 -   `clientId`: The bot's client (user) ID. Required for registering the slash commands
 -   `guildId`: ID of the server the bot will be moderating. Required for registering the slash commands
 -   `token`: The bot's token. Required to do anything with the bot
 
-## `channels` Object
+## `channels`
 
 -   `reactions`
     -   `id`: ID of the channel where reaction roles should be sent
