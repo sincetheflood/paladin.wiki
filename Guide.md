@@ -33,3 +33,9 @@ npm install
 Copy the `config.example.json` file to `config.json` and edit it to suit your needs. See [this wiki entry](https://github.com/Himmalerin/paladin/wiki/config.json) for information about the `config.js` file.
 
 Then, finally, you can start the bot! Run `node .` in the bot's folder.
+
+## Updating the bot
+
+If you downloaded the bot via the zip file you'll need to follow the "Setting up the bot itself" section again, minus setting `config.json` up again. If you cloned the repository with git, all you need do to update is run `git pull`.
+
+In both cases make sure to check the new `config.example.json` still uses the same format it did when you set your `config.json`, you may need to make some adjustments!
