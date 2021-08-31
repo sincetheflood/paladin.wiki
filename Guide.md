@@ -14,7 +14,7 @@ In the "OAuth2" tab of the bot application page check the "bot" and "application
 -   Public Threads
 -   Manage Messages
 
-Then head to the URL discord gives you and invite the bot to your server!
+Then head to the URL discord gives you and invite the bot (see the [discord.js guide](https://discordjs.guide/preparations/adding-your-bot-to-servers) for more details) to your server!
 
 ## Setting up the bot itself
 
