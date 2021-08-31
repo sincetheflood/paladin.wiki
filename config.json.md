@@ -30,7 +30,7 @@
     -   `delete`
         -   `id`: ID of the channel where message deletions should be sent
 
-## `bannedWords`
+## `badWords`
 
 -   `lazy`: Array containing a list of words that shouldn't be allowed as whole words
 -   `greedy`: Array containing a list of words that shouldn't be allowed anywhere in messages
