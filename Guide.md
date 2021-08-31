@@ -24,10 +24,11 @@ Download the repository via the [zip file](https://github.com/Himmalerin/paladin
 git clone https://github.com/Himmalerin/paladin.git
 ```
 
-Then install the required node packages:
+Then enter the bot's folder. Install the required node packages and register the commands:
 
 ```shell
 npm install
+node registerCommands.js
 ```
 
 Copy the `config.example.json` file to `config.json` and edit it to suit your needs. See [this wiki entry](https://github.com/Himmalerin/paladin/wiki/config.json) for information about the `config.js` file.
